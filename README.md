@@ -2,7 +2,7 @@
 
 This is a Wordpress plugin that allows you to easily post new wordpress posts to your discord channel as an embed using webhooks.
 
-Tested up to: 6.8
+Tested up to: 6.9
 
 ## __Key features__
 * Easy to use admin panel interface
